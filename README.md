@@ -6,7 +6,7 @@
 
 
 ## FORMULA:
-A = 2(3.14)RH + 2(3.14)R<sup>2</sup>
+A = 2πRH + 2πR<sup>2</sup>
 <br> A --> Area  ( in m<sup>2</sup> )
 <br> H --> Height
 <br> R --> Radius
